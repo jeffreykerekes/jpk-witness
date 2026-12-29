@@ -1,0 +1,23 @@
+Declaration of Accuracy and Evidence Provenance
+Jeffrey Kerekes
+OpenPGP fingerprint: D39E 4ACE A4FE 3E6B 547F 58C4 6174 3446 DFA7 D48F
+Attestation version: 1
+Date: 2026-12-20
+Manifest: https://jeffreykerekes.com/site_manifest.json.asc
+Manifest SHA-256: 4d74ba780ab30312654809c42c238f0824cb06a6187a9f607e5a8167e7546e36
+
+I adopt this professional record and its identified claims for evaluation by prospective employers and other readers assessing the record.
+
+I affirm that factual statements identified as my representations are accurate to the best of my knowledge and belief, following reasonable inquiry. Subjective judgments, estimates, and interpretations are labeled as such where they appear.
+
+I have represented my personal contributions, the contributions of collaborators, and the sources of supporting evidence accurately.
+
+Provenance: artifacts are identified as original third-party document, copy of original, candidate-authored document, reconstruction or calculation, transcription extraction or OCR, or redacted or otherwise modified version.
+
+Document integrity: I have not knowingly fabricated, materially altered, or presented candidate-created material as an authentic independent third-party record.
+
+Qualification and disclosure: I have disclosed material qualifications, known discrepancies, limitations, and uncertainty relevant to claims presented.
+
+Corrections: I accept responsibility for correcting material inaccuracies through a new traceable version, preserving superseded versions rather than silently replacing them.
+
+I understand prospective employers may examine these representations and supporting materials in making hiring decisions. Employer judges sufficiency. Candidate owns representation.
