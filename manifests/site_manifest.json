@@ -1,8 +1,8 @@
 {
   "steward": "Jeffrey Kerekes — D39E 4ACE A4FE 3E6B 547F 58C4 6174 3446 DFA7 D48F",
-  "timestamp": "2026-12-29T21:09:07Z",
-  "previous_manifest": "archive/manifests/site_manifest-20261227T192641Z.json.asc",
-  "previous_manifest_sha256": "2e2fb1c378ecef564436a50b8a44204aac83686ebefb45df3283812282bfe6bd",
+  "timestamp": "2026-12-29T21:26:57Z",
+  "previous_manifest": "archive/manifests/site_manifest-20261229T210907Z.json.asc",
+  "previous_manifest_sha256": "2d71c56d4d8bb85ababec4f075941971f1d410ac6685db62fbb16e72ecc7a867",
   "files": [
     {"path": "llms.txt", "sha256": "cfa84f007817bcf9d6ea38a38274a65844ff4f27684e6cbf805f91488fe2e6f0"},
     {"path": "resume.html", "sha256": "30e1c1c955dd2f5400599ee551622448195d95bb5d3d7afa5f4f0901af9b8b06"},
