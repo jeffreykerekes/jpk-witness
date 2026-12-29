@@ -4,7 +4,7 @@ OpenPGP fingerprint: D39E 4ACE A4FE 3E6B 547F 58C4 6174 3446 DFA7 D48F
 Attestation version: 1
 Date: 2026-12-20
 Manifest: https://jeffreykerekes.com/site_manifest.json.asc
-Manifest SHA-256: 4d74ba780ab30312654809c42c238f0824cb06a6187a9f607e5a8167e7546e36
+Manifest SHA-256: 363fa7a4b76d9d0583284204976552586ce14cc776fa676a7a5514d04c853f02
 
 I adopt this professional record and its identified claims for evaluation by prospective employers and other readers assessing the record.
 
